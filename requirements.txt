@@ -1,0 +1,4 @@
+# Study environment: CPython 3.9, CPU
+numpy==2.0.2
+scipy==1.13.1
+torch==2.8.0

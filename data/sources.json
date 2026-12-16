@@ -1,0 +1,27 @@
+[
+  {
+    "path": "data/raw/retailrocket.zip",
+    "url": "https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset",
+    "sha256": "b605e916a9379585d4a0a3f3c76abe7e5be4ed178b73d969e89061a2340ae191"
+  },
+  {
+    "path": "data/raw/cosmetics/2019-Oct.csv.gz",
+    "url": "https://data.rees46.com/datasets/cosmetics/2019-Oct.csv.gz",
+    "sha256": "c6b2c2871f8b800157e173cfeedd146483305c7d8a4e6d3395fb88aeff767d16"
+  },
+  {
+    "path": "data/raw/cosmetics/2019-Nov.csv.gz",
+    "url": "https://data.rees46.com/datasets/cosmetics/2019-Nov.csv.gz",
+    "sha256": "05dc46bf7da6e3bacba66f406a80ad538a7304a38159ec126c29ea78387a3137"
+  },
+  {
+    "path": "data/raw/cosmetics/2019-Dec.csv.gz",
+    "url": "https://data.rees46.com/datasets/cosmetics/2019-Dec.csv.gz",
+    "sha256": "f1be98b6d204c6500a873c0889efc05a063d8804e3e096309305f1b609aa2665"
+  },
+  {
+    "path": "data/raw/marketplace/2019-Oct.csv.gz",
+    "url": "https://data.rees46.com/datasets/marketplace/2019-Oct.csv.gz",
+    "sha256": "8ebca1ad741295297368f2cf0315e3f36853a1a11768fb16babf8c9b83838147"
+  }
+]

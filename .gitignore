@@ -1,0 +1,25 @@
+# Local datasets, visitor-level records and fitted parameters
+data/*
+!data/sources.json
+work/
+*.jsonl
+*.gz
+*.zip
+*.npy
+*.npz
+*.pt
+*.pth
+*.parquet
+*.pkl
+
+# Local tools and credentials
+.venv/
+venv/
+.env*
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
